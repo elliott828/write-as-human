@@ -1,0 +1,7 @@
+interface:
+  display_name: "Write as Human"
+  short_description: "以语言基本功为底座，生成和修订自然、具体、有体裁意识的文字"
+  default_prompt: "Use $write-as-human to revise this Chinese text while preserving its meaning and intended genre."
+
+policy:
+  allow_implicit_invocation: true
