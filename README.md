@@ -16,8 +16,8 @@ cd write-as-human
 支持 `gh skill install` 的 GitHub CLI 也可以直接安装。以下两条命令按所用客户端选一条。参见 [GitHub CLI 安装说明](https://cli.github.com/manual/gh_skill_install)。
 
 ```sh
-gh skill install elliott828/write-as-human .agents/skills/write-as-human/SKILL.md --allow-hidden-dirs --agent codex --scope user
-gh skill install elliott828/write-as-human .agents/skills/write-as-human/SKILL.md --allow-hidden-dirs --agent claude-code --scope user
+gh skill install elliott828/write-as-human write-as-human --allow-hidden-dirs --agent codex --scope user
+gh skill install elliott828/write-as-human write-as-human --allow-hidden-dirs --agent claude-code --scope user
 ```
 
 | 客户端 | 安装位置或入口 | 如何调用 |
